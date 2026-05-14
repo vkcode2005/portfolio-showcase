@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova-AI | Neural Control Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>Nova-AI</span>
+            </div>
+            <nav>
+                <a href="#" class="active"><i class="icon-dash"></i> Dashboard</a>
+                <a href="#"><i class="icon-agents"></i> Neural Agents</a>
+                <a href="#"><i class="icon-data"></i> Data Lake</a>
+                <a href="#"><i class="icon-model"></i> Model Training</a>
+                <a href="#"><i class="icon-settings"></i> System Config</a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="status-indicator">
+                    <span class="pulse"></span> System Online
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search neural pathways...">
+                </div>
+                <div class="header-actions">
+                    <div class="notification-bell">
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Admin&background=b026ff&color=fff" alt="User">
+                        <span>Nexus Admin</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Grid -->
+            <div class="grid">
+                <!-- Top Stats -->
+                <div class="stats-row">
+                    <div class="stat-card glass">
+                        <div class="stat-label">Active Agents</div>
+                        <div class="stat-value">1,284</div>
+                        <div class="stat-trend positive">+12.5%</div>
+                    </div>
+                    <div class="stat-card glass">
+                        <div class="stat-label">CPU Load</div>
+                        <div class="stat-value">42.8%</div>
+                        <div class="stat-progress">
+                            <div class="progress-bar" style="width: 42.8%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-card glass">
+                        <div class="stat-label">Inference Rate</div>
+                        <div class="stat-value">8.2k/s</div>
+                        <div class="stat-trend neutral">Steady</div>
+                    </div>
+                    <div class="stat-card glass">
+                        <div class="stat-label">Memory</div>
+                        <div class="stat-value">12.4 GB</div>
+                        <div class="stat-progress">
+                            <div class="progress-bar warning" style="width: 78%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Visualization & Charts -->
+                <div class="row-middle">
+                    <div class="viz-card glass">
+                        <h3>Neural Core Visualization</h3>
+                        <div class="core-img-container">
+                            <img src="neural-core.png" alt="Neural Core" id="neuralCoreImg">
+                            <div class="scanline"></div>
+                        </div>
+                    </div>
+                    <div class="chart-card glass">
+                        <h3>Inference Activity (24h)</h3>
+                        <div class="chart-container">
+                            <canvas id="inferenceChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Sections -->
+                <div class="row-bottom">
+                    <div class="agents-list glass">
+                        <h3>Active Neural Agents</h3>
+                        <div class="agent-item">
+                            <div class="agent-avatar" style="background: #00f2ff"></div>
+                            <div class="agent-info">
+                                <strong>Cipher-7</strong>
+                                <span>Logic Processing</span>
+                            </div>
+                            <div class="agent-status active">Operational</div>
+                        </div>
+                        <div class="agent-item">
+                            <div class="agent-avatar" style="background: #b026ff"></div>
+                            <div class="agent-info">
+                                <strong>Ghost-X</strong>
+                                <span>Anomaly Detection</span>
+                            </div>
+                            <div class="agent-status warning">Recalibrating</div>
+                        </div>
+                        <div class="agent-item">
+                            <div class="agent-avatar" style="background: #ff2e63"></div>
+                            <div class="agent-info">
+                                <strong>Void-0</strong>
+                                <span>Data Archiving</span>
+                            </div>
+                            <div class="agent-status active">Operational</div>
+                        </div>
+                    </div>
+                    <div class="logs-card glass">
+                        <h3>System Logs</h3>
+                        <div class="logs-container" id="systemLogs">
+                            <!-- Logs will be injected by script -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- Access Request Modal -->
+    <div id="accessModal" class="modal-overlay">
+        <div class="modal-card glass">
+            <span class="close-modal">&times;</span>
+            <div class="security-icon"></div>
+            <h2>Security Verification</h2>
+            <p>Accessing the Neural Data Lake requires Level 4 clearance.</p>
+            <div class="auth-box">
+                <input type="password" placeholder="ENTER CLEARANCE KEY">
+                <button class="btn-auth">AUTHORIZE</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
